@@ -1,2 +1,3 @@
 (library
- (name lithos))
+ (name lithos)
+ (libraries unix))
