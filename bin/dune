@@ -1,4 +1,4 @@
 (executable
  (public_name lithos)
  (name main)
- (libraries lithos))
+ (libraries lithos cmdliner))
